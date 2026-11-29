@@ -1,5 +1,4 @@
 # Topic queue. `shorts run` pops the first entry; `shorts topics --fill` asks Claude for more.
-- 'Asking the agent to fix lint errors by disabling the rule is a trap: say the rule stays on'
 - 'An agent changing ten files for a one-line fix is a scope bug: say which files may change'
 - 'Asking the agent to "clean up" while it fixes a bug mixes two diffs: say fix first, cleanup in a separate run'
 - 'An agent that cannot reproduce the bug will guess a fix: hand it the exact steps that fail'
