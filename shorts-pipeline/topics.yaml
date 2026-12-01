@@ -1,5 +1,4 @@
 # Topic queue. `shorts run` pops the first entry; `shorts topics --fill` asks Claude for more.
-- 'An agent that cannot reproduce the bug will guess a fix: hand it the exact steps that fail'
 - 'Letting the agent write the test after the code makes the test copy the bug: ask for the test first'
 - 'A long agent session drifts from your first instruction: put the one rule that matters at the end of each prompt'
 - 'Agents invent file paths that do not exist: ask it to list the directory before it edits'
