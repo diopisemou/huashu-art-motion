@@ -1,5 +1,4 @@
 # Topic queue. `shorts run` pops the first entry; `shorts topics --fill` asks Claude for more.
-- 'Agents invent file paths that do not exist: ask it to list the directory before it edits'
 - 'Agents fix the symptom, not the cause: ask for the root cause in one sentence before it edits anything'
 - 'Pasting a whole stack trace buries the line that matters: point the agent at the first frame in your code'
 - 'Agents say a migration is safe without running it: ask it to run the migration on a copy first'

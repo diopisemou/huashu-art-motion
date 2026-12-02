@@ -59,7 +59,7 @@
       "subs_gained": 0,
       "engaged_views": 0,
       "window_views": 0,
-      "rel": 0.98
+      "rel": 0.93
     }
   },
   {
@@ -80,7 +80,7 @@
       "comments": 0,
       "published_at": "2026-10-09T19:27:06Z",
       "fetched": "2026-11-18T11:10:01+00:00",
-      "rel": 0.23,
+      "rel": 0.22,
       "avg_view_pct": 53.75,
       "avg_view_s": 21,
       "shares": 0,
@@ -140,7 +140,7 @@
       "subs_gained": 0,
       "engaged_views": 2,
       "window_views": 2,
-      "rel": 1.03
+      "rel": 0.98
     }
   },
   {
@@ -167,7 +167,7 @@
       "subs_gained": 0,
       "engaged_views": 2,
       "window_views": 4,
-      "rel": 0.47
+      "rel": 0.44
     }
   },
   {
@@ -194,7 +194,7 @@
       "subs_gained": 0,
       "engaged_views": 1,
       "window_views": 6,
-      "rel": 0.48
+      "rel": 0.46
     }
   },
   {
@@ -221,7 +221,7 @@
       "subs_gained": 0,
       "engaged_views": 60,
       "window_views": 125,
-      "rel": 5.6
+      "rel": 5.33
     }
   },
   {
@@ -248,7 +248,7 @@
       "subs_gained": 0,
       "engaged_views": 10,
       "window_views": 33,
-      "rel": 2.73
+      "rel": 2.6
     }
   },
   {
@@ -275,7 +275,7 @@
       "subs_gained": 0,
       "engaged_views": 51,
       "window_views": 117,
-      "rel": 1.3
+      "rel": 1.24
     }
   },
   {
@@ -302,7 +302,7 @@
       "subs_gained": 0,
       "engaged_views": 23,
       "window_views": 82,
-      "rel": 0.7
+      "rel": 0.67
     }
   },
   {
@@ -329,7 +329,7 @@
       "subs_gained": 0,
       "engaged_views": 43,
       "window_views": 199,
-      "rel": 2.08
+      "rel": 1.97
     }
   },
   {
@@ -363,7 +363,7 @@
       "subs_gained": 0,
       "engaged_views": 72,
       "window_views": 217,
-      "rel": 1.6
+      "rel": 1.52
     }
   },
   {
@@ -397,7 +397,7 @@
       "subs_gained": 0,
       "engaged_views": 69,
       "window_views": 292,
-      "rel": 2.63
+      "rel": 2.5
     }
   },
   {
@@ -431,7 +431,7 @@
       "subs_gained": 0,
       "engaged_views": 28,
       "window_views": 97,
-      "rel": 0.67
+      "rel": 0.64
     }
   },
   {
@@ -465,7 +465,7 @@
       "subs_gained": 0,
       "engaged_views": 21,
       "window_views": 74,
-      "rel": 1.05
+      "rel": 1.0
     }
   },
   {
@@ -499,7 +499,7 @@
       "subs_gained": 0,
       "engaged_views": 27,
       "window_views": 71,
-      "rel": 0.55
+      "rel": 0.53
     }
   },
   {
@@ -533,7 +533,7 @@
       "subs_gained": 0,
       "engaged_views": 11,
       "window_views": 53,
-      "rel": 0.32
+      "rel": 0.3
     }
   },
   {
@@ -567,7 +567,7 @@
       "subs_gained": 0,
       "engaged_views": 16,
       "window_views": 51,
-      "rel": 0.37
+      "rel": 0.35
     }
   },
   {
@@ -601,7 +601,7 @@
       "subs_gained": 1,
       "engaged_views": 52,
       "window_views": 138,
-      "rel": 1.08
+      "rel": 1.03
     }
   },
   {
@@ -635,7 +635,7 @@
       "subs_gained": 0,
       "engaged_views": 19,
       "window_views": 92,
-      "rel": 0.65
+      "rel": 0.62
     }
   },
   {
@@ -669,7 +669,7 @@
       "subs_gained": 0,
       "engaged_views": 53,
       "window_views": 148,
-      "rel": 1.0
+      "rel": 0.95
     }
   },
   {
@@ -703,7 +703,7 @@
       "subs_gained": 0,
       "engaged_views": 37,
       "window_views": 121,
-      "rel": 1.02
+      "rel": 0.97
     }
   },
   {
@@ -737,7 +737,7 @@
       "subs_gained": 0,
       "engaged_views": 17,
       "window_views": 88,
-      "rel": 0.72
+      "rel": 0.68
     }
   },
   {
@@ -771,7 +771,7 @@
       "subs_gained": 0,
       "engaged_views": 6,
       "window_views": 30,
-      "rel": 0.22
+      "rel": 0.21
     }
   },
   {
@@ -805,7 +805,7 @@
       "subs_gained": 0,
       "engaged_views": 52,
       "window_views": 133,
-      "rel": 1.14
+      "rel": 1.09
     }
   },
   {
@@ -839,7 +839,7 @@
       "subs_gained": 0,
       "engaged_views": 100,
       "window_views": 886,
-      "rel": 5.93
+      "rel": 5.64
     }
   },
   {
@@ -873,7 +873,7 @@
       "subs_gained": 0,
       "engaged_views": 202,
       "window_views": 852,
-      "rel": 5.95
+      "rel": 5.65
     }
   },
   {
@@ -907,7 +907,7 @@
       "subs_gained": 0,
       "engaged_views": 51,
       "window_views": 245,
-      "rel": 1.98
+      "rel": 1.88
     }
   },
   {
@@ -941,7 +941,7 @@
       "subs_gained": 0,
       "engaged_views": 280,
       "window_views": 1018,
-      "rel": 7.29
+      "rel": 6.93
     }
   },
   {
@@ -975,7 +975,7 @@
       "subs_gained": 0,
       "engaged_views": 33,
       "window_views": 190,
-      "rel": 1.63
+      "rel": 1.55
     }
   },
   {
@@ -1009,7 +1009,7 @@
       "subs_gained": 0,
       "engaged_views": 8,
       "window_views": 64,
-      "rel": 0.45
+      "rel": 0.43
     }
   },
   {
@@ -1043,7 +1043,7 @@
       "subs_gained": 0,
       "engaged_views": 54,
       "window_views": 758,
-      "rel": 4.72
+      "rel": 4.48
     }
   },
   {
@@ -1077,7 +1077,7 @@
       "subs_gained": 0,
       "engaged_views": 389,
       "window_views": 1005,
-      "rel": 6.9
+      "rel": 6.56
     }
   },
   {
@@ -1104,14 +1104,14 @@
       "likes": 1,
       "comments": 0,
       "published_at": "2026-11-02T11:26:04Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 31.489999999999995,
       "avg_view_s": 11,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 25,
       "window_views": 170,
-      "rel": 1.2
+      "rel": 1.14
     }
   },
   {
@@ -1138,14 +1138,14 @@
       "likes": 1,
       "comments": 0,
       "published_at": "2026-11-02T20:26:44Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 55.1,
       "avg_view_s": 22,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 38,
       "window_views": 214,
-      "rel": 1.96
+      "rel": 1.86
     }
   },
   {
@@ -1172,14 +1172,14 @@
       "likes": 1,
       "comments": 0,
       "published_at": "2026-11-04T11:17:59Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 23.48,
       "avg_view_s": 9,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 22,
       "window_views": 96,
-      "rel": 0.61
+      "rel": 0.58
     }
   },
   {
@@ -1206,14 +1206,14 @@
       "likes": 2,
       "comments": 0,
       "published_at": "2026-11-04T20:23:00Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 32.17,
       "avg_view_s": 11,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 46,
       "window_views": 218,
-      "rel": 1.56
+      "rel": 1.48
     }
   },
   {
@@ -1240,14 +1240,14 @@
       "likes": 1,
       "comments": 0,
       "published_at": "2026-11-05T11:16:18Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 19.08,
       "avg_view_s": 8,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 9,
       "window_views": 21,
-      "rel": 0.13
+      "rel": 0.12
     }
   },
   {
@@ -1274,14 +1274,14 @@
       "likes": 2,
       "comments": 0,
       "published_at": "2026-11-05T20:19:09Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 23.73,
       "avg_view_s": 9,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 97,
       "window_views": 279,
-      "rel": 1.79
+      "rel": 1.7
     }
   },
   {
@@ -1308,14 +1308,14 @@
       "likes": 1,
       "comments": 0,
       "published_at": "2026-11-06T11:17:54Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 13.08,
       "avg_view_s": 5,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 1,
       "window_views": 14,
-      "rel": 0.08
+      "rel": 0.07
     }
   },
   {
@@ -1342,14 +1342,14 @@
       "likes": 1,
       "comments": 0,
       "published_at": "2026-11-06T20:29:52Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 55.19,
       "avg_view_s": 22,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 13,
       "window_views": 48,
-      "rel": 0.44
+      "rel": 0.42
     }
   },
   {
@@ -1376,14 +1376,14 @@
       "likes": 1,
       "comments": 0,
       "published_at": "2026-11-11T09:39:49Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 26.27,
       "avg_view_s": 10,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 24,
       "window_views": 63,
-      "rel": 0.42
+      "rel": 0.4
     }
   },
   {
@@ -1410,14 +1410,14 @@
       "likes": 2,
       "comments": 0,
       "published_at": "2026-11-11T11:18:58Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 26.3,
       "avg_view_s": 11,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 17,
       "window_views": 64,
-      "rel": 0.42
+      "rel": 0.4
     }
   },
   {
@@ -1444,7 +1444,7 @@
       "likes": 1,
       "comments": 0,
       "published_at": "2026-11-13T16:00:49Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 29.17,
       "avg_view_s": 8,
       "shares": 0,
@@ -1483,14 +1483,14 @@
       "likes": 2,
       "comments": 0,
       "published_at": "2026-11-13T16:01:02Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 32.12,
       "avg_view_s": 10,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 34,
       "window_views": 218,
-      "rel": 1.56
+      "rel": 1.48
     },
     "wrong_channel_upload": {
       "video_id": "6JCbNnL31Kg",
@@ -1522,7 +1522,7 @@
       "likes": 0,
       "comments": 0,
       "published_at": "2026-11-13T15:49:16Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 38.62,
       "avg_view_s": 11,
       "shares": 0,
@@ -1561,14 +1561,14 @@
       "likes": 0,
       "comments": 0,
       "published_at": "2026-11-14T11:16:20Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 25.679999999999996,
       "avg_view_s": 8,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 18,
       "window_views": 129,
-      "rel": 0.85
+      "rel": 0.81
     }
   },
   {
@@ -1595,14 +1595,14 @@
       "likes": 0,
       "comments": 0,
       "published_at": "2026-11-14T20:14:06Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 36.57,
       "avg_view_s": 12,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 19,
       "window_views": 150,
-      "rel": 1.13
+      "rel": 1.07
     }
   },
   {
@@ -1629,14 +1629,14 @@
       "likes": 1,
       "comments": 0,
       "published_at": "2026-11-15T11:24:01Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 15.89,
       "avg_view_s": 6,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 13,
       "window_views": 136,
-      "rel": 0.78
+      "rel": 0.74
     }
   },
   {
@@ -1663,14 +1663,14 @@
       "likes": 1,
       "comments": 0,
       "published_at": "2026-11-15T20:15:54Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 36.46,
       "avg_view_s": 12,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 30,
       "window_views": 139,
-      "rel": 1.05
+      "rel": 0.99
     }
   },
   {
@@ -1697,14 +1697,14 @@
       "likes": 0,
       "comments": 0,
       "published_at": "2026-11-16T11:22:52Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 20.69,
       "avg_view_s": 6,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 1,
       "window_views": 53,
-      "rel": 0.33
+      "rel": 0.31
     }
   },
   {
@@ -1731,14 +1731,14 @@
       "likes": 0,
       "comments": 0,
       "published_at": "2026-11-18T11:21:36Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 14.2,
       "avg_view_s": 5,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 4,
       "window_views": 68,
-      "rel": 0.38
+      "rel": 0.36
     }
   },
   {
@@ -1765,14 +1765,14 @@
       "likes": 0,
       "comments": 0,
       "published_at": "2026-11-18T20:24:59Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 65.63,
       "avg_view_s": 21,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 4,
       "window_views": 54,
-      "rel": 0.54
+      "rel": 0.52
     }
   },
   {
@@ -1799,14 +1799,14 @@
       "likes": 1,
       "comments": 0,
       "published_at": "2026-11-19T11:17:42Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 38.26,
       "avg_view_s": 12,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 12,
       "window_views": 89,
-      "rel": 0.68
+      "rel": 0.65
     }
   },
   {
@@ -1833,14 +1833,14 @@
       "likes": 1,
       "comments": 0,
       "published_at": "2026-11-19T20:13:31Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 23.45,
       "avg_view_s": 8,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 7,
       "window_views": 23,
-      "rel": 0.15
+      "rel": 0.14
     }
   },
   {
@@ -1867,14 +1867,14 @@
       "likes": 0,
       "comments": 0,
       "published_at": "2026-11-20T11:15:07Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 27.93,
       "avg_view_s": 10,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 25,
       "window_views": 150,
-      "rel": 1.02
+      "rel": 0.97
     }
   },
   {
@@ -1901,14 +1901,14 @@
       "likes": 1,
       "comments": 0,
       "published_at": "2026-11-20T20:15:27Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 103,
       "avg_view_s": 24,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 66,
       "window_views": 291,
-      "rel": 3.87
+      "rel": 3.68
     }
   },
   {
@@ -1935,14 +1935,14 @@
       "likes": 1,
       "comments": 0,
       "published_at": "2026-11-21T11:14:09Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 23.19,
       "avg_view_s": 8,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 33,
       "window_views": 197,
-      "rel": 1.25
+      "rel": 1.19
     }
   },
   {
@@ -1969,14 +1969,14 @@
       "likes": 0,
       "comments": 0,
       "published_at": "2026-11-21T20:15:54Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 30.94,
       "avg_view_s": 9,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 19,
       "window_views": 121,
-      "rel": 0.85
+      "rel": 0.81
     }
   },
   {
@@ -2003,14 +2003,14 @@
       "likes": 1,
       "comments": 0,
       "published_at": "2026-11-25T11:12:59Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 44.7,
       "avg_view_s": 12,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 9,
       "window_views": 57,
-      "rel": 0.47
+      "rel": 0.45
     }
   },
   {
@@ -2037,14 +2037,14 @@
       "likes": 0,
       "comments": 0,
       "published_at": "2026-11-25T20:18:31Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 22.35,
       "avg_view_s": 7,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 25,
-      "window_views": 157,
-      "rel": 0.99
+      "window_views": 158,
+      "rel": 0.94
     }
   },
   {
@@ -2071,14 +2071,14 @@
       "likes": 1,
       "comments": 0,
       "published_at": "2026-11-26T11:13:46Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 37.2,
       "avg_view_s": 12,
       "shares": 1,
       "subs_gained": 0,
       "engaged_views": 14,
       "window_views": 45,
-      "rel": 0.34
+      "rel": 0.32
     }
   },
   {
@@ -2105,7 +2105,7 @@
       "likes": 0,
       "comments": 0,
       "published_at": "2026-11-26T20:18:26Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 44.76,
       "avg_view_s": 14,
       "shares": 0,
@@ -2139,14 +2139,14 @@
       "likes": 2,
       "comments": 0,
       "published_at": "2026-11-27T11:16:11Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 40.15,
       "avg_view_s": 14,
       "shares": 2,
       "subs_gained": 1,
       "engaged_views": 46,
       "window_views": 106,
-      "rel": 0.93
+      "rel": 0.89
     }
   },
   {
@@ -2173,7 +2173,7 @@
       "likes": 0,
       "comments": 0,
       "published_at": "2026-11-27T20:20:10Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 20.75,
       "avg_view_s": 7,
       "shares": 0,
@@ -2207,14 +2207,14 @@
       "likes": 0,
       "comments": 0,
       "published_at": "2026-11-28T11:16:40Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
+      "fetched": "2026-12-02T20:09:58+00:00",
       "avg_view_pct": 42.82,
       "avg_view_s": 11,
       "shares": 0,
       "subs_gained": 0,
       "engaged_views": 48,
       "window_views": 243,
-      "rel": 1.94
+      "rel": 1.84
     }
   },
   {
@@ -2241,14 +2241,14 @@
       "likes": 2,
       "comments": 0,
       "published_at": "2026-11-28T20:25:23Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
-      "avg_view_pct": 41.52,
-      "avg_view_s": 13,
+      "fetched": "2026-12-02T20:09:58+00:00",
+      "avg_view_pct": 38.71,
+      "avg_view_s": 12,
       "shares": 2,
       "subs_gained": 0,
-      "engaged_views": 10,
-      "window_views": 22,
-      "rel": 0.18
+      "engaged_views": 11,
+      "window_views": 23,
+      "rel": 0.17
     }
   },
   {
@@ -2275,14 +2275,14 @@
       "likes": 3,
       "comments": 0,
       "published_at": "2026-11-29T11:25:10Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
-      "avg_view_pct": 35.63,
+      "fetched": "2026-12-02T20:09:58+00:00",
+      "avg_view_pct": 35.65,
       "avg_view_s": 9,
       "shares": 0,
       "subs_gained": 0,
-      "engaged_views": 95,
-      "window_views": 242,
-      "rel": 1.82
+      "engaged_views": 96,
+      "window_views": 244,
+      "rel": 1.73
     }
   },
   {
@@ -2309,14 +2309,14 @@
       "likes": 1,
       "comments": 0,
       "published_at": "2026-11-29T20:12:10Z",
-      "fetched": "2026-12-02T11:09:17+00:00",
-      "avg_view_pct": 37.93,
+      "fetched": "2026-12-02T20:09:58+00:00",
+      "avg_view_pct": 37.86,
       "avg_view_s": 9,
       "shares": 0,
       "subs_gained": 0,
-      "engaged_views": 45,
-      "window_views": 98,
-      "rel": 0.76
+      "engaged_views": 46,
+      "window_views": 99,
+      "rel": 0.73
     }
   },
   {
@@ -2343,7 +2343,14 @@
       "likes": 2,
       "comments": 0,
       "published_at": "2026-11-30T11:15:04Z",
-      "fetched": "2026-12-02T11:09:17+00:00"
+      "fetched": "2026-12-02T20:09:58+00:00",
+      "avg_view_pct": 43.65,
+      "avg_view_s": 12,
+      "shares": 0,
+      "subs_gained": 0,
+      "engaged_views": 116,
+      "window_views": 297,
+      "rel": 2.33
     }
   },
   {
@@ -2370,7 +2377,13 @@
       "likes": 1,
       "comments": 0,
       "published_at": "2026-11-30T20:13:54Z",
-      "fetched": "2026-12-02T11:09:17+00:00"
+      "fetched": "2026-12-02T20:09:58+00:00",
+      "avg_view_pct": 52.46999999999999,
+      "avg_view_s": 17,
+      "shares": 0,
+      "subs_gained": 0,
+      "engaged_views": 23,
+      "window_views": 65
     }
   },
   {
@@ -2393,11 +2406,11 @@
     "url": "https://youtube.com/shorts/K71t87wVKjs",
     "note": "built by the 06:07 Routine (Tue Dec 1, first Short of the day, no audit: Tuesday); terminal t4_terminal (title, prompt, out, clear, prompt, out, highlight); topic line only, no docs page, no tool command claimed (prompt-habit topic; repro line is a user-typed example); lint clean after removing an invented '2s' timing, 68 words; QA OK, one warning: pace 175 wpm (0 frozen, STT 1.0, -14.0 LUFS, 24.6 s): next terminal use ~55 words; critic retold the topic exactly but voted HOLD on caption fragments, empty window in frame 1/after clear, caption over yellow end card; all standard for t4/end card, no rebuild; published public to Clawexa (@clawexa) as K71t87wVKjs, verified via API; cross-post SKIPPED: Postiz API 401 'No subscription found' (needs Bachir). Topic line was consumed by build.",
     "stats": {
-      "views": 56,
+      "views": 58,
       "likes": 2,
       "comments": 0,
       "published_at": "2026-12-01T11:14:58Z",
-      "fetched": "2026-12-02T11:09:17+00:00"
+      "fetched": "2026-12-02T20:09:58+00:00"
     }
   },
   {
@@ -2420,11 +2433,11 @@
     "url": "https://youtube.com/shorts/joYuSdP113Q",
     "note": "built by the 15:07 Routine (Tue Dec 1, second Short of the UTC day after the am terminal); explainer t1_3b1b (title, equation, point, line, equation, point); topic line only, no docs page, no tool commands claimed; lint clean after trimming 87->77 words; QA OK no warnings (0 frozen, 144 wpm, STT 1.0, -14.0 LUFS, 33.4 s); critic retold the topic exactly but voted HOLD on sparse frame 1 (mid-write 'expected'), mid-fade bullets, flat/empty chart, small chart label, caption over yellow end card; all standard for t1/end card, no rebuild; published public to Clawexa (@clawexa) as joYuSdP113Q, verified via API; cross-post SKIPPED: Postiz API 401 'No subscription found' (needs Bachir). Topic line was consumed by build. Next explainer: give the line cue real varying values, a flat line reads as empty.",
     "stats": {
-      "views": 20,
+      "views": 21,
       "likes": 0,
       "comments": 0,
       "published_at": "2026-12-01T20:25:23Z",
-      "fetched": "2026-12-02T11:09:17+00:00"
+      "fetched": "2026-12-02T20:09:58+00:00"
     }
   },
   {
@@ -2445,6 +2458,33 @@
       "lint_warnings": 0
     },
     "url": "https://youtube.com/shorts/4i59kPVJK_o",
-    "note": "built by the 06:07 Routine (Wed Dec 2, first Short of the day, no audit: Wednesday); terminal t4_terminal (title, prompt, out, clear, prompt, out, highlight); topic line only, no docs page, no tool commands claimed (prompt-habit topic; prompts are user-typed examples); lint clean first try, 71 words; QA OK no warnings (0 frozen, 157 wpm, STT 1.0, -14.0 LUFS, 28.4 s); critic retold the topic exactly but voted HOLD on caption fragments across sampled frames, empty window in frame 1/after clear, doubled caption on yellow end card; all standard for t4/end card, no rebuild; published public to Clawexa (@clawexa) as 4i59kPVJK_o, verified via API; cross-post SKIPPED: Postiz API 401 'No subscription found' (needs Bachir). Topic line was consumed by build."
+    "note": "built by the 06:07 Routine (Wed Dec 2, first Short of the day, no audit: Wednesday); terminal t4_terminal (title, prompt, out, clear, prompt, out, highlight); topic line only, no docs page, no tool commands claimed (prompt-habit topic; prompts are user-typed examples); lint clean first try, 71 words; QA OK no warnings (0 frozen, 157 wpm, STT 1.0, -14.0 LUFS, 28.4 s); critic retold the topic exactly but voted HOLD on caption fragments across sampled frames, empty window in frame 1/after clear, doubled caption on yellow end card; all standard for t4/end card, no rebuild; published public to Clawexa (@clawexa) as 4i59kPVJK_o, verified via API; cross-post SKIPPED: Postiz API 401 'No subscription found' (needs Bachir). Topic line was consumed by build.",
+    "stats": {
+      "views": 64,
+      "likes": 1,
+      "comments": 0,
+      "published_at": "2026-12-02T11:21:03Z",
+      "fetched": "2026-12-02T20:09:58+00:00"
+    }
+  },
+  {
+    "date": "2026-12-02T20:13:01+00:00",
+    "topic": "Agents invent file paths that do not exist: ask it to list the directory before it edits",
+    "title": "AI agent file paths: make it list the folder first",
+    "format": "explainer",
+    "grammar": "t1_3b1b",
+    "duration": 28.63,
+    "qa_ok": true,
+    "video_id": "EE60ciHhrz4",
+    "out_dir": "out/2026-12-02-ai-agent-file-paths-make-it-list-the-folder-firs",
+    "metrics": {
+      "words": 73,
+      "pace_wpm": 160.0,
+      "frozen_pct": 0.0,
+      "longest_still_s": 0.0,
+      "lint_warnings": 0
+    },
+    "url": "https://youtube.com/shorts/EE60ciHhrz4",
+    "note": "built by the 15:07 Routine (Wed Dec 2, second Short of the UTC day after the am terminal); explainer t1_3b1b (title, equation, point, line, equation, point); topic line only, no docs page, no tool commands claimed; lint clean first try, 73 words; QA OK no warnings (0 frozen, 160 wpm, STT 1.0, -14.0 LUFS, 28.6 s); critic retold the topic exactly but voted HOLD on mid-write headline at frame 1, smeared bullet, caption fragments, clipped caption on yellow end card; all standard for t1/end card, no rebuild; published public to Clawexa (@clawexa) as EE60ciHhrz4, verified via API; cross-post SKIPPED: Postiz API 401 'No subscription found' (needs Bachir). Topic line was consumed by build."
   }
 ]
