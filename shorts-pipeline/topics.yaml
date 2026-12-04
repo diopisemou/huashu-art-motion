@@ -1,4 +1,8 @@
 # Topic queue. `shorts run` pops the first entry; `shorts topics --fill` asks Claude for more.
-- 'Agents say a migration is safe without running it: ask it to run the migration on a copy first'
 - 'One giant prompt hides the real task: split it into plan, then edit, then check'
 - 'Agents keep old code around as a fallback: tell it to delete the old path, not keep both'
+- 'Agents write mocks that always pass: ask for one test that hits the real dependency'
+- 'Agents fix the error message, not the cause: ask what input produced it'
+- 'Agents rename things halfway: ask it to grep for every old name before it says done'
+- 'Agents swallow errors with empty catch blocks: tell it to let failures surface'
+- 'Agents add config flags for one case: ask it to hardcode first, generalize on the second use'
