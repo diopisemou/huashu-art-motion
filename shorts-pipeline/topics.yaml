@@ -1,5 +1,4 @@
 # Topic queue. `shorts run` pops the first entry; `shorts topics --fill` asks Claude for more.
-- 'One giant prompt hides the real task: split it into plan, then edit, then check'
 - 'Agents keep old code around as a fallback: tell it to delete the old path, not keep both'
 - 'Agents write mocks that always pass: ask for one test that hits the real dependency'
 - 'Agents fix the error message, not the cause: ask what input produced it'
