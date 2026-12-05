@@ -1,5 +1,4 @@
 # Topic queue. `shorts run` pops the first entry; `shorts topics --fill` asks Claude for more.
-- 'Agents keep old code around as a fallback: tell it to delete the old path, not keep both'
 - 'Agents write mocks that always pass: ask for one test that hits the real dependency'
 - 'Agents fix the error message, not the cause: ask what input produced it'
 - 'Agents rename things halfway: ask it to grep for every old name before it says done'
