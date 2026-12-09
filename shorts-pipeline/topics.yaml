@@ -1,4 +1,8 @@
 # Topic queue. `shorts run` pops the first entry; `shorts topics --fill` asks Claude for more.
-- 'Agents rename things halfway: ask it to grep for every old name before it says done'
 - 'Agents swallow errors with empty catch blocks: tell it to let failures surface'
 - 'Agents add config flags for one case: ask it to hardcode first, generalize on the second use'
+- 'Agents leave TODO comments instead of finishing: ask it to list every TODO it added before it says done'
+- 'Agents keep dead code after a refactor: ask it to delete anything nothing calls anymore'
+- 'Agents fix the test instead of the bug: tell it the test is right until you say otherwise'
+- 'Agents copy a function instead of reusing yours: ask it to search for an existing helper first'
+- 'Agents widen types to any to silence errors: tell it to fix the type, not loosen it'
