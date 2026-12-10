@@ -1,5 +1,4 @@
 # Topic queue. `shorts run` pops the first entry; `shorts topics --fill` asks Claude for more.
-- 'Agents add config flags for one case: ask it to hardcode first, generalize on the second use'
 - 'Agents leave TODO comments instead of finishing: ask it to list every TODO it added before it says done'
 - 'Agents keep dead code after a refactor: ask it to delete anything nothing calls anymore'
 - 'Agents fix the test instead of the bug: tell it the test is right until you say otherwise'
