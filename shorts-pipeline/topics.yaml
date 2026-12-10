@@ -1,5 +1,4 @@
 # Topic queue. `shorts run` pops the first entry; `shorts topics --fill` asks Claude for more.
-- 'Agents leave TODO comments instead of finishing: ask it to list every TODO it added before it says done'
 - 'Agents keep dead code after a refactor: ask it to delete anything nothing calls anymore'
 - 'Agents fix the test instead of the bug: tell it the test is right until you say otherwise'
 - 'Agents copy a function instead of reusing yours: ask it to search for an existing helper first'
