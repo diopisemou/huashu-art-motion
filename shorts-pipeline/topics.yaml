@@ -1,5 +1,4 @@
 # Topic queue. `shorts run` pops the first entry; `shorts topics --fill` asks Claude for more.
-- 'Agents keep dead code after a refactor: ask it to delete anything nothing calls anymore'
 - 'Agents fix the test instead of the bug: tell it the test is right until you say otherwise'
 - 'Agents copy a function instead of reusing yours: ask it to search for an existing helper first'
 - 'Agents widen types to any to silence errors: tell it to fix the type, not loosen it'
