@@ -1,5 +1,4 @@
 # Topic queue. `shorts run` pops the first entry; `shorts topics --fill` asks Claude for more.
-- 'Agents copy a function instead of reusing yours: ask it to search for an existing helper first'
 - 'Agents widen types to any to silence errors: tell it to fix the type, not loosen it'
 - 'Agents leave console.log and debug prints behind: ask for a diff review that flags them before you commit'
 - 'Agents install the package but skip the lockfile: ask it to show the lockfile change in the diff'
