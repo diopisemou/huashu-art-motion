@@ -1,5 +1,4 @@
 # Topic queue. `shorts run` pops the first entry; `shorts topics --fill` asks Claude for more.
-- 'Agents leave console.log and debug prints behind: ask for a diff review that flags them before you commit'
 - 'Agents install the package but skip the lockfile: ask it to show the lockfile change in the diff'
 - 'Agents write happy-path tests only: ask for the three inputs most likely to break it'
 - 'Agents catch the symptom and skip the cause: ask it to write the root cause in one sentence first'
