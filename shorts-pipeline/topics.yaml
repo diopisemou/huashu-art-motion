@@ -1,4 +1,8 @@
 # Topic queue. `shorts run` pops the first entry; `shorts topics --fill` asks Claude for more.
-- 'Agents write happy-path tests only: ask for the three inputs most likely to break it'
 - 'Agents catch the symptom and skip the cause: ask it to write the root cause in one sentence first'
 - 'Agents rewrite a whole file for a two-line change: ask for the smallest diff that works'
+- 'Agents hardcode the value that makes the test pass: ask it to prove the fix with a second input'
+- 'Agents leave secrets in example code: ask it to move every key to an env var and list them'
+- 'Agents change the public function signature quietly: ask it to list every caller it touched'
+- 'Agents say a bug is fixed without reproducing it: ask for the failing run before and the passing run after'
+- 'Agents catch every exception the same way: ask which errors should stop the program'
