@@ -1,5 +1,4 @@
 # Topic queue. `shorts run` pops the first entry; `shorts topics --fill` asks Claude for more.
-- 'Agents rewrite a whole file for a two-line change: ask for the smallest diff that works'
 - 'Agents hardcode the value that makes the test pass: ask it to prove the fix with a second input'
 - 'Agents leave secrets in example code: ask it to move every key to an env var and list them'
 - 'Agents change the public function signature quietly: ask it to list every caller it touched'
